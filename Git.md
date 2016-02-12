@@ -1,4 +1,4 @@
-# Guidelines
+# Guidelines for This Project
 * ALWAYS work on a separate branch! Make a PR (pull request) whenever you have finished a task so that it may be checked and reviewed.
 * Name the separate branch [activity_name]/[task].    
 For example, [activity_name] can be 'bug', 'task', etc. and [task] will be 'game', 'create_button', 'create_home_page' etc.
